@@ -29,14 +29,14 @@ To get the best stability, maximum FPS, and zero conflicts, please follow these 
 
 1. Download **AME Wizard Beta** from the official website (`ameliorated.io`) and download the latest **SANL OS Playbook (`.apbx`)** from the [Releases](https://github.com/S4NLO/SANL-OS/releases) page.
 2. Temporarily disable **Windows Security** (*Real-time Protection* & *Tamper Protection*) so AME Wizard can apply system optimizations without interruption.
-3. Run **AME Wizard** as Administrator, then drag and drop the **`SANL_OS_1.2.apbx`** file into the window.
+3. Run **AME Wizard** as Administrator, then drag and drop the **`SANL_OS.apbx`** file into the window.
 4. Follow the on-screen setup prompts and choose your preferred options.
 5. Wait until the process finishes — your PC will **restart automatically** when complete.
-6. After rebooting, open **SANL OS Dash 1.2** to manage all tweaks, telemetry, and tools.
+6. After rebooting, open **SANL OS Dash to manage all tweaks, telemetry, and tools.
 
 ---
 
-## ✨ Key Features in SANL OS Dash 1.2
+## ✨ Key Features in SANL OS Dash
 
 - **Bilingual UI (English & Iraqi Arabic):** Instant language switcher with clean RTL layout and embedded `Noto Kufi Arabic` font.
 - **Live Hardware Telemetry:** Real-time CPU/GPU usage, temperatures (°C), VRAM, RAM, and active Timer Resolution — automatically pauses while gaming to save resources.
@@ -76,11 +76,11 @@ To get the best stability, maximum FPS, and zero conflicts, please follow these 
 3. شغّل **AME Wizard** كمسؤول (Run as Administrator)، وبعدها اسحب ملف **`SANL_OS_1.2.apbx`** وذبّه داخل نافذة البرنامج.
 4. امشي ويا الخطوات الظاهرة على الشاشة واختار الإعدادات اللي تناسبك.
 5. انتظر لحد ما يخلّص — الجهاز راح **يعيد تشغيل تلقائياً** أول ما يكمل التطبيق.
-6. بعد ما يشتغل الجهاز، افتح **SANL OS Dash 1.2** وتحكّم بكل شي براحتك.
+6. بعد ما يشتغل الجهاز، افتح **SANL OS Dash ** وتحكّم بكل شي براحتك.
 
 ---
 
-## ✨ أبرز مميزات SANL OS Dash 1.2
+## ✨ أبرز مميزات SANL OS Dash
 
 - **واجهة باللغتين (عربي عراقي + English):** تبديل فوري بين اللهجة العراقية الأنيقة والإنجليزي بخط عربي مدمج (`Noto Kufi Arabic`) وتنسيق RTL مضبوط.
 - **مراقبة حية للهاردوير (Live Telemetry):** عرض مباشر لاستهلاك وحرارة المعالج وكرت الشاشة (°C)، استهلاك الـ VRAM والرام، ودقة الـ Timer — وتتوقف تلقائياً وقت اللعب حتى ما تسحب أي موارد.
