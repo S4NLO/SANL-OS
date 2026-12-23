@@ -1,7 +1,7 @@
 # SANL-OS
 100% Free &amp; Ad-Free Windows 11 Optimization Playbook &amp; Control Center (Live Telemetry, 117+ Tweaks, DNS/Ping Benchmark, Game Booster) — By Sanlo (هاشم رياض)
 
-# ⚡ SANL OS 1.2 — Playbook & Control Center
+# ⚡ SANL OS — Playbook & Control Center
 
 > **100% Free & Ad-Free Windows 11 Optimization Suite**  
 > Developed by **Sanlo (هاشم رياض)**
