@@ -1,108 +1,73 @@
-# SANL-OS
-100% Free &amp; Ad-Free Windows 11 Optimization Playbook &amp; Control Center (Live Telemetry, 117+ Tweaks, DNS/Ping Benchmark, Game Booster) — By Sanlo (هاشم رياض)
+<div align="center">
 
-# ⚡ SANL OS — Playbook & Control Center
+# SANL OS & SANL OS Dash
 
-> **100% Free & Ad-Free Windows 11 Optimization Suite**  
-> Developed by **Sanlo (هاشم رياض)**
+**Windows 11 Low-Latency Gaming Playbook + Modern Smoked-Acrylic Control Center**  
+**بلاي بوك تحسين ويندوز 11 للألعاب + لوحة تحكم زجاجية متكاملة بالعربي العراقي والإنجليزي**
 
----
+![Platform](https://img.shields.io/badge/Platform-Windows%2011%20(x64)-0078D6?style=for-the-badge)
+![Playbook](https://img.shields.io/badge/Playbook-v1.2.0-E11D48?style=for-the-badge)
+![Dash](https://img.shields.io/badge/SANL%20OS%20Dash-v1.6.0-10B981?style=for-the-badge)
+![Price](https://img.shields.io/badge/100%25%20Free-Zero%20Ads-F59E0B?style=for-the-badge)
 
-## ⚠️ Important: Before You Apply the Playbook (Read First!)
-
-To get the best stability, maximum FPS, and zero conflicts, please follow these steps **in order** before applying the **SANL OS Playbook** or installing **SANL OS Dash**:
-
-1. **Clean Install Stock Windows (Recommended):**  
-   Start with a fresh, official, unmodified (vanilla) Windows installation — avoid pre-modded ISOs or systems that already have other optimization scripts/tweakers applied.
-2. **Install All Windows Updates:**  
-   Run **Windows Update** and update your system to the latest available build and security patches, then restart your PC.
-3. **Install Your Graphics Card (GPU) Driver:**  
-   Download and install the latest official GPU driver (**AMD Adrenalin**, **NVIDIA**, or **Intel**) before running the playbook.
-4. **Install Chipset Drivers (Especially for AMD):**  
-   If you are on an **AMD** platform (Ryzen / X3D), download and install the latest **AMD Chipset Drivers** from AMD's official website first (this ensures proper power plans and core scheduling).
-5. **Restart & Proceed:**  
-   Once Windows is fully updated and your GPU + Chipset drivers are installed, restart your PC — you are now ready to apply the Playbook below.
-
----
-
-## 🛠️ How to Apply SANL OS Playbook (AME Wizard)
-
-1. Download **AME Wizard Beta** from the official website (`ameliorated.io`) and download the latest **SANL OS Playbook (`.apbx`)** from the [Releases](https://github.com/S4NLO/SANL-OS/releases) page.
-2. Temporarily disable **Windows Security** (*Real-time Protection* & *Tamper Protection*) so AME Wizard can apply system optimizations without interruption.
-3. Run **AME Wizard** as Administrator, then drag and drop the **`SANL_OS.apbx`** file into the window.
-4. Follow the on-screen setup prompts and choose your preferred options.
-5. Wait until the process finishes — your PC will **restart automatically** when complete.
-6. After rebooting, open **SANL OS Dash to manage all tweaks, telemetry, and tools.
-
----
-
-## ✨ Key Features in SANL OS Dash
-
-- **Bilingual UI (English & Iraqi Arabic):** Instant language switcher with clean RTL layout and embedded `Noto Kufi Arabic` font.
-- **Live Hardware Telemetry:** Real-time CPU/GPU usage, temperatures (°C), VRAM, RAM, and active Timer Resolution — automatically pauses while gaming to save resources.
-- **117+ Tweaks & 38 Services:** Full read/write control over Windows Toggles, Network, Gaming Tweaks, Security, and Services — each with a **risk badge** (`Safe` / `Reboot` / `Advanced`), **1-click Google Search (`🔍`)** explanation, and **1-click Undo** from the Activity bell.
-- **Competitive Mode (Game Booster):** Auto-detects installed games (Steam, Epic, Ubisoft, EA, Battle.net, Rockstar), boosts process priority, trims standby RAM, applies your gaming power plan, and restores everything once the game closes.
-- **Ping / Jitter / Timer & DNS Benchmark:** Measure Ping, Jitter, Packet Loss, and real Timer Resolution (with before/after comparison), plus benchmark 5 DNS servers (`Cloudflare`, `Google`, `Quad9`, `AdGuard`, `OpenDNS`) and apply the fastest in one click.
-- **Old Drivers & Windows AI Cleaner:** Safely removes duplicate older driver packages (never force-deletes active drivers) and cleanly disables Windows Copilot, Recall, and Notepad/Paint AI.
-- **Startup Manager & Quick Fix Tools:** Manage Windows startup apps safely, clean Shader Caches (with `>1 GB` smart alerts), flush/reset network stack, restart Explorer, and run `SFC / DISM` repairs.
-- **Export PC Specs:** Copy a Discord-ready spec sheet or save a stylish SANL OS PNG hardware card.
-- **Built-in Auto-Updater:** Automatically checks GitHub Releases (`S4NLO/SANL-OS`), displays What's New, and updates seamlessly.
-
----
-
-<div dir="rtl">
-
-## ⚠️ مهم جداً: قبل لا تطبّق الـ Playbook وتنصّب الأداة
-
-حتى تاخذ أعلى سلاسة واستقرار وأفضل فريمات بدون أي مشاكل أو تعارضات بالنظام، يفضّل تمشي على هاي الخطوات **بالترتيب** قبل ما تستخدم **SANL OS**:
-
-1. **فرمت الويندوز بنسخة خام أصلية (مهم جداً):**  
-   الأفضل تبدي بويندوز خام رسمي بدون أي تعديلات سابقة، وتبتعد عن النسخ المعدّلة أو جهاز مطبّق عليه سكربتات وأدوات تحسين ثانية من قبل.
-2. **حدّث الويندوز لآخر تحديث:**  
-   افتح **Windows Update** ونزّل آخر التحديثات الرسمية بالكامل، وبعدها سوّي إعادة تشغيل (Restart) للجهاز.
-3. **نصّب تعريف كرت الشاشة (GPU Driver):**  
-   نزّل ونصّب آخر تعريف رسمي لكرت الشاشة مالتك (**AMD** أو **NVIDIA** أو **Intel**) قبل ما تبدي بالـ Playbook.
-4. **نصّب تعريف التشيبست (خصوصاً إذا جهازك AMD):**  
-   إذا معالجك **AMD** (مثل معالجات Ryzen / X3D)، ضروري كلش تنزّل وتنصّب آخر **AMD Chipset Driver** من موقع AMD الرسمي قبل ما تطبّق الأداة حتى تشتغل خطط الطاقة والأنوية مضبوط.
-5. **سوّي ريستارت وبلّش:**  
-   بعد ما تكمل التحديثات وتعريف كرت الشاشة والتشيبست وتسوي ريستارت، هسة جهازك جاهز 100% للخطوات الجوّة.
-
----
-
-## 🛠️ خطوات تطبيق SANL OS Playbook عبر AME Wizard
-
-1. نزّل برنامج **AME Wizard Beta** من موقعه الرسمي (`ameliorated.io`)، ونزّل آخر نسخة من ملف **`SANL_OS_1.2.apbx`** من صفحة [الإصدارات (Releases)](https://github.com/S4NLO/SANL-OS/releases).
-2. طفي حماية الويندوز مؤقتاً (*Real-time Protection* و *Tamper Protection*) حتى يگدر AME Wizard يطبّق التعديلات بدون ما يوقفه النظام.
-3. شغّل **AME Wizard** كمسؤول (Run as Administrator)، وبعدها اسحب ملف **`SANL_OS_1.2.apbx`** وذبّه داخل نافذة البرنامج.
-4. امشي ويا الخطوات الظاهرة على الشاشة واختار الإعدادات اللي تناسبك.
-5. انتظر لحد ما يخلّص — الجهاز راح **يعيد تشغيل تلقائياً** أول ما يكمل التطبيق.
-6. بعد ما يشتغل الجهاز، افتح **SANL OS Dash ** وتحكّم بكل شي براحتك.
-
----
-
-## ✨ أبرز مميزات SANL OS Dash
-
-- **واجهة باللغتين (عربي عراقي + English):** تبديل فوري بين اللهجة العراقية الأنيقة والإنجليزي بخط عربي مدمج (`Noto Kufi Arabic`) وتنسيق RTL مضبوط.
-- **مراقبة حية للهاردوير (Live Telemetry):** عرض مباشر لاستهلاك وحرارة المعالج وكرت الشاشة (°C)، استهلاك الـ VRAM والرام، ودقة الـ Timer — وتتوقف تلقائياً وقت اللعب حتى ما تسحب أي موارد.
-- **أكثر من 117 تعديل و38 خدمة:** تحكّم كامل بالمفاتيح السريعة، الشبكة، تويكس الألعاب، الحماية، والخدمات — ويا **شارة خطورة** (`آمن` / `يحتاج ريستارت` / `للمتقدمين`)، **زر بحث Google (`🔍`)** يم كل خيار حتى تفهمه قبل التعديل، وزر **تراجع فوري (`رجّعه`)** من أيقونة الجرس.
-- **وضع التنافس للألعاب (Competitive Mode):** يكتشف الألعاب المنصّبة تلقائياً (Steam, Epic, Ubisoft, EA, Battle.net, Rockstar)، يرفع أولوية اللعبة، يفرّغ الرام الاحتياطية، يشغّل خطة طاقة الألعاب، ويرجّع كل شي تلقائياً بس تسد اللعبة.
-- **فحص البنغ والثبات وأسرع DNS:** قياس فعلي للـ Ping والـ Jitter وفقدان الحزم ودقة الـ Timer مع مقارنة قبل وبعد، زائد فحص 5 سيرفرات DNS (`Cloudflare`, `Google`, `Quad9`, `AdGuard`, `OpenDNS`) وتطبيق الأسرع بضغطة زر.
-- **تنظيف التعريفات القديمة ومكوّنات Windows AI:** حذف نسخ التعريفات القديمة المكرّرة بأمان بدون لمس التعريفات الفعّالة، وتعطيل Copilot وRecall وميزات الـ AI بالمفكرة والرسّام.
-- **مدير بدء التشغيل وأزرار الإنقاذ (Quick Fix):** تحكّم ببرامج إقلاع الويندوز، تنظيف كاش الشيدرز مع تنبيه ذكي إذا عبر `1 GB`، تصفير الشبكة، إعادة تشغيل Explorer، وإصلاح ملفات النظام (`SFC / DISM`).
-- **تصدير مواصفات الجهاز:** نسخ نص مرتّب جاهز لـ Discord أو حفظ بطاقة صورة PNG فخمة بنفس ستايل SANL OS.
-- **تحديث تلقائي (Auto-Update):** يفحص إصدارات GitHub تلقائياً (`S4NLO/SANL-OS`) ويراويك شنو اللي تغيّر ويحدّث البرنامج بضغطة زر.
+*Built by **Sanlo (هاشم رياض)** — 100% Free & Ad-Free*
 
 </div>
 
 ---
 
-## 🔗 Developer & Support | المطور والدعم
+## نظرة سريعة (العربية)
 
-- **Developer / المطور:** Sanlo — هاشم رياض
-- **Discord Server:** https://discord.gg/TETTTDDExX
-- **Discord User:** `sanlo`
-- **Steam:** https://steamcommunity.com/id/SANL0/
-- **Support (Rafidain Mastercard / SuperQi):** `7112377622`
+**SANL OS** هو مشروع متكامل لتحسين ويندوز 11 وتقليل التأخير (Low Latency) وإزالة الثقل والخدمات الخلفية ومكونات الذكاء الاصطناعي غير الضرورية للگيمرز، يتكوّن من جزئين:
 
-> Enjoying how smooth your PC feels? SANL OS is 100% free and ad-free — even a small tip helps support future updates!  
-> عجبتك سلاسة البي سي مالتك هسة؟ البرنامج مجاني 100% وخالي من الإعلانات — دعمك البسيط يساعدنا نكمّل بالتحديثات الجاية!
+1. **SANL OS Playbook (`v1.2.0`):** يُطبّق مرة واحدة على ويندوز نظيف عبر AME Wizard لتهيئة النظام وتنظيفه من الجذر، وينصّب وياك **SANL OS Dash** تلقائياً.
+2. **SANL OS Dash (`v1.6.0`):** لوحة تحكم زجاجية (Smoked Acrylic) خفيفة جداً ومبنية بـ `.NET 8 WPF`، تدعم **اللهجة العراقية والإنجليزية** مع **تحديث تلقائي** مباشر من GitHub بدون ما تحتاج تفرمت أو تعيد تنصيب البلاي بوك.
+
+### أبرز مميزات SANL OS Dash (`v1.6.0`)
+* **أكثر من 117 تعديل و38 خدمة نظام:** كل خيار يقرأ حالته الحقيقية من جهازك، ويمّه زر بحث Google لشرحه، مع **تراجع فوري بضغطة زر (1-Click Undo)** من داخل الإشعار أو من سجل الجرس.
+* **مراقبة حية للهاردوير والـ Timer:** عدادات دائرية انسيابية تقرأ حرارة وضغط الـ CPU والـ GPU والرام ودقة المؤقّت (`0.50ms`)، **وتتوقف تلقائياً أول ما تفتح لعبة** حتى ما تستهلك أي فريم.
+* **وضع التنافس (Competitive Mode):** يرفع أولوية اللعبة ويحوّل لخطة طاقة الألعاب ويوقّف الأعباء الخلفية وقت اللعب.
+* **فاحص البنغ وأسرع DNS:** يختبر سيرفرات DNS العالمية ويطبّق الأسرع لخطك بضغطة زر مع فحص Ping / Jitter.
+* **أدوات صيانة وتنظيف متقدمة:**
+  * منظّف كاش الشيدرز (AMD / NVIDIA / DirectX).
+  * منظّف نسخ التعريفات القديمة المكرّرة بأمان.
+  * إزالة وإعادة مكونات Windows AI (Copilot / Recall / Paint AI).
+  * حذف البرامج من الجذر مع فحص البقايا والريجستري + مدير برامج بدء التشغيل.
+* **واجهة زجاجية سلسة (`v1.6.0`):** تمرير انسيابي حقيقي للشاشات السريعة (60/144/240Hz)، إضاءة زجاجية تلحگ الماوس، 10 ثيمات لونية، وضع ليلي/نهاري، واختصارات كيبورد (`Ctrl+1` إلى `Ctrl+6` و `Ctrl+K` للبحث الشامل).
+* **إرسال الاقتراحات والملاحظات:** صفحة مدمجة داخل الداشبورد للتواصل المباشر مع المطور وتصدير مواصفات جهازك كبطاقة PNG أو نص مرتّب.
+
+---
+
+## Overview (English)
+
+**SANL OS** is a clean, gamer-focused Windows 11 optimization suite designed to reduce input latency, strip background bloat, and give you live, reversible control over your system:
+
+1. **SANL OS Playbook (`v1.2.0`):** Applied once on a fresh Windows 11 install via AME Wizard — removes bloat/telemetry, configures low-latency defaults, and installs **SANL OS Dash**.
+2. **SANL OS Dash (`v1.6.0`):** A sleek `.NET 8 WPF` smoked-acrylic Control Center supporting **English & Iraqi Arabic** with **built-in GitHub auto-updates** via the `dash-latest` release channel.
+
+### Key Highlights (`v1.6.0`)
+* **117+ Live System Controls & 38 Windows Services:** Reads real-time system state, includes per-item Google search helpers, favorites, JSON profile export/import, and **1-Click Undo** directly from the toast notification or Activity drawer.
+* **Live Hardware Telemetry & Zero-FPS-Impact Auto-Pause:** Fluid animated CPU, GPU, RAM, and Timer Resolution (`0.50ms`) gauges that pause automatically while gaming.
+* **Competitive Mode & Power Plan Manager:** Auto-switch to your gaming power plan and prioritize launched games.
+* **Network Latency & DNS Benchmark:** Benchmark DNS resolvers, measure Ping/Jitter & Timer Resolution, and apply the fastest DNS in one click.
+* **Maintenance & Cleanup Suite:** Shader cache cleaner, safe superseded driver cleaner, Windows AI (Copilot/Recall) toggle, deep root app uninstaller, and Startup Manager.
+* **Fluid v1.6.0 UI/UX:** Frame-rate-independent momentum smooth scroll, Fluent Reveal cursor spotlight, tactile button micro-interactions, smooth modal/drawer transitions, 10 accent themes, Dark/Light acrylic modes, and `Ctrl+1..6` + `Ctrl+K` keyboard shortcuts.
+
+---
+
+## طريقة التنصيب / Installation
+
+1. حمّل أحدث إصدار كامل (**`Latest`**) من صفحة [Releases](https://github.com/S4NLO/SANL-OS/releases) (`SANL-OS.zip`).
+2. ثبّت تحديثات ويندوز 11 وتعريفات كرت الشاشة والـ Chipset أولاً على نسخة نظيفة.
+3. شغّل البلاي بوك عبر **AME Wizard** — وبعد ما يخلص ويعيد التشغيل، راح تلقى **SANL OS Dash** جاهز وشغّال.
+4. أي تحديث مستقبلي للداشبورد (مثل `v1.6.0` وما بعدها) راح يوصلك تلقائياً من داخل البرنامج بدون إعادة فورمات.
+
+---
+
+## التواصل ودعم المطور / Contact & Support
+
+* **المطور / Developer:** هاشم رياض (**Sanlo**)
+* **GitHub:** [S4NLO/SANL-OS](https://github.com/S4NLO/SANL-OS)
+* **Steam:** [SANL0](https://steamcommunity.com/id/SANL0/)
+* **Discord Username:** `sanlo`
+* **دعم المطور (اختياري):** البرنامج **مجاني 100% وبدون أي إعلانات** — تگدر تدعم استمرار التحديثات عبر ماستركارد الرافدين / سوبر كي (`7112377622`) أو من زر الدعم داخل الداشبورد.
