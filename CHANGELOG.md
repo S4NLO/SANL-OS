@@ -1,11 +1,41 @@
-﻿# 📋 سجل التحديثات الكامل — SANL OS & SANL OS Dash Changelog
+# 📋 سجل التحديثات الكامل — SANL OS & SANL OS Dash Changelog
 
 جميع التغييرات والميزات التي تمت إضافتها وتطويرها في **SANL OS Dash** و **SANL OS Playbook** عبر الإصدارات.  
 Full version history for **SANL OS Dash** and **SANL OS Playbook** by **Sanlo (هاشم رياض)**.
 
 ---
 
-## ⚡ v1.6.4 (الإصدار الحالي / Latest)
+## ✨ v1.6.6 (الإصدار الحالي / Latest — تحديث الواجهة الزجاجية الحية)
+* **انتقال الكرة الزجاجية المتوهّجة (`Plasma Glass Orb`):** حركة انفجار ضوئي ناعم بقناع متدرّج وحافة زجاجية لؤلؤية بدون أي حواف حادة، تعمل عند التبديل بين الوضع المظلم والأبيض **وأيضاً** عند تغيير أي لون من ثيمات النيون الـ 18.
+* **موجات القراءة الحيّة بمركز القيادة (`Live Waveform Sparklines`):** رسم موجي انسيابي مباشر (`Cubic Bezier`) مع نقطة نبض مضيئة داخل كل بطاقة من البطاقات الأربع (**المعالج**، **كرت الشاشة**، **الرام**، و**المؤقّت**) يتغيّر لونه تلقائياً حسب الحرارة والضغط.
+* **لمعة الحواف الزجاجية الهادئة (`Minimalist Traveling Shimmer`):** وميض زجاجي ناعم ينساب ذهاباً وإياباً على حواف بطاقات مركز القيادة والتويكس والمفاتيح والشبكة والأمان والخدمات بموجتين متعاكستين، مبني على فرشاة GPU خفيفة جداً وبأداء ثابت.
+* **توقّف تلقائي ذكي وقت اللعب:** تتوقف كل التأثيرات والموجات تلقائياً عند تشغيل وضع التنافس أو تصغير النافذة للحفاظ على صفر استهلاك أثناء الألعاب، مع توافق كامل مع إضاءة الماوس (`Fluent Reveal`).
+
+**English:**
+* **Plasma Glass Orb Transition:** Volumetric glowing glass-orb bloom with feathered radial opacity mask and pearlescent specular rim when switching Dark/Light mode or any of the 18 Neon Themes.
+* **Live Telemetry Waveform Sparklines:** Real-time smooth Cubic Bezier waveform graphs with a glowing pulse tip inside all 4 Command Center cards (CPU, GPU, RAM & Timer) with dynamic temperature/load coloring.
+* **Minimalist Traveling Edge Shimmer:** Subtle dual-phase edge glint gliding gently back and forth across Command Center, Tweak, Toggle, Network, Security & Service cards via a shared GPU-light brush.
+* **Zero-Impact Gaming Awareness:** Automatically pauses all ambient shimmer and sparkline animations during Competitive Mode or when minimized, while staying seamlessly responsive to Fluent Reveal hover.
+
+---
+
+## 🛡️ v1.6.5
+* **إصلاح جذري لمفاتيح الأجهزة والخدمات (Wi-Fi / Bluetooth / Hotspot / Location / Printing):** إعادة تفعيل درايفرات النواة المعطّلة تلقائياً (`BTHUSB`، `BTHPORT`، `HidBth`، `RFCOMM`، `NativeWifiP` لحل خطأ `Code 32`)، تفعيل وتعطيل محوّلات الهاردوير فعلياً عبر `pnputil`، وضبط وتشغيل كل الخدمات وخدمات المستخدم (`BluetoothUserService_*`، `BthAvctpSvc`، `RmSvc`، `WlanSvc`) فوراً مع إعادة محاولة تلقائية.
+* **تطوير شامل لوضع التنافس (Competitive Mode):** مراقبة إغلاق اللعبة دائماً حتى عند إطفاء رفع الأولوية، إصلاح خيار «سد SANL OS بعد تشغيل اللعبة» واختصارات `--boost` حتى لا تبطّل البوست، تفعيل حقيقي لأولوية الـ GPU والـ I/O، دعم معالجات Intel الهجينة بـ `Physical Cores Only`، واستعادة كاملة لأولوية Steam وخمول المعالج بعد اللعب بدون تجميد الواجهة.
+* **تفريغ أعمق لكاش الرام + استقرار الـ Telemetry:** إضافة `MemoryEmptyWorkingSets` و `MemoryFlushModifiedList` قبل تفريغ Standby List لتنظيف خانة `Cached` بمدير المهام بشكل فعلي، وإصلاح تجمّد قراءات الكرت والحرارة بالمسار الاحتياطي مع منع استهلاك المعالج.
+* **حماية أقوى بحذف البرامج والتحميلات:** اكتشاف إلغاء الحذف (`Cancel`) أو بقاء البرنامج منصّباً حتى ما يُعرض كمجلد بقايا، ومسح الملفات الناقصة تلقائياً عند فشل التحميل.
+* **إصلاحات شاملة بالنظام والواجهة:** إصلاح محاذاة `struct TP` (64-bit) بتويك الصوت، تنظيف وسوم `<details>` و `<summary>` بنافذة التحديث التلقائي، إصلاح توقف مؤقّت الحضور (`_presenceTimer`)، التحقق الفعلي من تطبيق الـ DNS والخدمات، إيقاف إعادة تفعيل الشفافية المتكرر، منع التمرير خلف النوافذ، وتوحيد اللهجة العراقية (`گ`).
+
+**English:**
+* **Wi-Fi, Bluetooth & Device Toggles Fixed:** Automatically heals disabled kernel drivers (`BTHUSB`, `BTHPORT`, `HidBth`, `RFCOMM`, `NativeWifiP` — fixing Device Manager Code 32), cleanly enables/disables PnP hardware adapters via `pnputil`, and configures/starts Manual & per-user services (`BluetoothUserService_*`, `BthAvctpSvc`, `RmSvc`, `WlanSvc`) with SCM retry.
+* **Competitive Mode Overhaul:** Always monitors game exit regardless of priority toggle, fixes `Close Dash After Game Launch` and `--boost` shortcuts, implements real GPU/I/O priority, fixes hybrid CPU physical-core affinity via Windows topology API, runs async with zero UI freeze, and restores Steam priority & CPU idle states on exit.
+* **Deeper RAM Purge & Telemetry Fixes:** Flushes Working Sets + Modified List + Low-Priority & Full Standby Lists to clear Task Manager `Cached` memory; fixes frozen WMI/PowerShell fallback telemetry and throttles external probes to prevent CPU overhead.
+* **Safer Uninstaller & Downloads:** Detects cancelled/still-installed apps so active programs are never flagged for root deletion; removes partial files on download failure and disposes cancellation tokens cleanly.
+* **Under-the-Hood Polish:** Fixes 64-bit `struct TP` alignment in Audio Enhancements, strips `<details>/<summary>` tags in Auto-Update notes, keeps `_presenceTimer` alive, verifies actual DNS & Service state changes, prevents scroll bleed-through behind modals, and refines Iraqi Arabic wording.
+
+---
+
+## ⚡ v1.6.4
 * **شفافية وتراجع كامل للبروفايلات الجاهزة:** زر «شنو يتغيّر؟» للمعاينة قبل التطبيق، عرض تفصيلي لكل خيار تغيّر (`قبل ← بعد`) داخل البطاقة، وزر تراجع فوري يرجّع إعداداتك السابقة بالضبط (من البطاقة + الإشعار + سجل الجرس، ومحفوظ حتى بعد إغلاق البرنامج).
 * **سجل التحديثات الكامل داخل البرنامج:** نافذة مدمجة (Changelog) تستعرض كل الإصدارات والتغييرات السابقة بالعربي العراقي والإنجليزي من الشريط العلوي وصفحة الإعدادات وصفحة عن البرنامج.
 * **انتقال موجة دائرية عشوائي وسلس (Dark ↔ Light):** حركة موجة ناعمة وأبطأ (`880ms`) تنطلق من مواقع عشوائية متغيّرة عبر الشاشة بالاتجاهين.
