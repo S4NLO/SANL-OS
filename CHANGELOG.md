@@ -5,7 +5,23 @@ Full version history for **SANL OS Dash** and **SANL OS Playbook** by **Sanlo (�
 
 ---
 
-## ✨ v1.6.6 (الإصدار الحالي / Latest — تحديث الواجهة الزجاجية الحية)
+## 🩸 v1.6.7 (الإصدار الحالي / Latest — إصدار VAMP / Opium المظلم)
+* **وضع `VAMP / Opium` المظلم الدموي بضغطة زر:** زر **`VAMP`** مباشر بالشريط العلوي (وفي الإعدادات) يحوّل الواجهة فوراً إلى زجاج أسود فاحم OLED (`VampTheme.xaml`) مع حواف بطاقات حادة (`Brutalist`) ولمعة حواف قرمزية عالية التباين، ويرجّع ثيمك السابق تلقائياً وقت ما تطفيه.
+* **ستايل الوهج الحي الخامس (`Blood Eclipse`):** هالة كسوف دموي تنبض بإيقاع دگات القلب (`lub-dub`)، ضباب قرمزي متحرك، **خط نبض قلب حي (`Live EKG`)** ينساب بأسفل الخلفية، إطارات زوايا كاميرا، وخطوط `CRT` خفيفة (تتوقف تلقائياً وقت اللعب أو التصغير).
+* **انتقالات `VHS Glitch-Tear` بستايل كين كارسن وPlayboi Carti:** تقطيعات شاشة أفقية، تشتيت ألوان `RGB`، وميض ستروب ثنائي، تحبيب فيلم `VHS` حي، وشق ضوئي قرمزي — مع ومضة غليتش سريعة عند التنقّل بين الصفحات.
+* **3 عوالم VAMP مستقلة ومختلفة جذرياً (محصورة باللوب وقت تفعيل VAMP فقط):** `Opium Vamp` (أسود فاحم + كروم أبيض + نبض دموي)، `Whole Lotta Red` (غارق بالأحمر الدموي القاني)، و `Blood Moon` (كسوف بنفسجي داكن + جمر دموي).
+* **شاشة إقلاع (`Splash Screen`) أسطورية بوضع VAMP:** حواف حادة، أطياف شعار `RGB` متقطعة مع دگات القلب، خط نبض `EKG` حي، خطوط `CRT`، عدّاد وقت `REC ●`، وزر معاينة فوري من الإعدادات.
+
+**English:**
+* **1-Click `VAMP / Opium` Dark Edition:** Dedicated `VAMP` pill in the top bar (and Settings) switches Dash to pitch-black OLED glass (`VampTheme.xaml`), brutalist sharp corners, and intense edge shimmer — cleanly restoring your previous standard theme when turned off.
+* **New 5th Ambient Style (`Blood Eclipse`):** Realistic double-beat heartbeat eclipse halo, drifting fog, live sweeping **EKG heartbeat waveform**, live VHS film grain, `REC ●` viewfinder brackets, and CRT scanlines (auto-pauses while gaming or minimized).
+* **Ken Carson / Playboi Carti Inspired `VHS Glitch-Tear` Transitions:** 4-band horizontal slice jitter, RGB chromatic split ghosts, 2-hit hard strobe, static noise burst & diagonal crimson slash — plus snappy VHS micro-glitch on page turns.
+* **3 Radically Distinct VAMP-Only Themes (Exclusive VAMP Loop):** `Opium Vamp` (Monochrome Jet Black + Chrome White + Blood Pulse), `Whole Lotta Red` (Deep Crimson-Soaked Burgundy), and `Blood Moon` (Midnight Lunar Violet + Molten Blood-Ember).
+* **Legendary VAMP Startup Splash Screen:** Sharp brutalist frame, heartbeat chromatic-aberration logo ghosts, live EKG line, VHS film grain, live `RAW` timecode & 1-click Splash preview button in Settings.
+
+---
+
+## ✨ v1.6.6
 * **انتقال الكرة الزجاجية المتوهّجة (`Plasma Glass Orb`):** حركة انفجار ضوئي ناعم بقناع متدرّج وحافة زجاجية لؤلؤية بدون أي حواف حادة، تعمل عند التبديل بين الوضع المظلم والأبيض **وأيضاً** عند تغيير أي لون من ثيمات النيون الـ 18.
 * **موجات القراءة الحيّة بمركز القيادة (`Live Waveform Sparklines`):** رسم موجي انسيابي مباشر (`Cubic Bezier`) مع نقطة نبض مضيئة داخل كل بطاقة من البطاقات الأربع (**المعالج**، **كرت الشاشة**، **الرام**، و**المؤقّت**) يتغيّر لونه تلقائياً حسب الحرارة والضغط.
 * **لمعة الحواف الزجاجية الهادئة (`Minimalist Traveling Shimmer`):** وميض زجاجي ناعم ينساب ذهاباً وإياباً على حواف بطاقات مركز القيادة والتويكس والمفاتيح والشبكة والأمان والخدمات بموجتين متعاكستين، مبني على فرشاة GPU خفيفة جداً وبأداء ثابت.
